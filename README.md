@@ -1,19 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=100&section=header" width="100%" alt="Header Wave" />
+  <img src="./banner.svg" width="100%" alt="Punsara Bimal Neon Banner" />
 </div>
+
+<br />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Punsara+Bimal;B.Ed.+(Hons)+in+Information+Technology+Undergraduate;Web%2C+Android+%26+Python+Developer;Future+IT+Educator;Automation+Enthusiast" alt="Typing SVG" />
+  <img src="./terminal.svg" width="100%" alt="Animated Linux Terminal" />
 </div>
-
----
-
-### About Me
-
-- **Education:** Pursuing a B.Ed. (Hons) in Information Technology in Sri Lanka, focusing on modern IT education and software engineering.
-- **Development Focus:** Building offline-first web applications, lightweight Android apps with Jetpack Compose, and Python CLI automation tools.
-- **Mobile Workflow:** Developing, automating, and deploying projects directly from Android using Termux, Linux CLI, and GitHub Actions CI/CD.
-- **Design Philosophy:** Clean, minimalist, dark-mode user interfaces with zero-bloat performance.
 
 ---
 
