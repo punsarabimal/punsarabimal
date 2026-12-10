@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=header" width="100%" alt="Header Wave" />
+</div>
+
+<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Punsara+Bimal;B.Ed.+(Hons)+in+Information+Technology+Undergraduate;Web%2C+Android+%26+Python+Developer;Future+IT+Educator;Automation+Enthusiast" alt="Typing SVG" />
 </div>
 
@@ -35,6 +39,10 @@
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=punsarabimal&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=punsarabimal&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=punsarabimal&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </div>
 
 ---
