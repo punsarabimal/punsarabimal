@@ -17,17 +17,6 @@
 
 ---
 
-### Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[StageCast Pro](https://github.com/punsarabimal/stagecast)** | Multi-screen presentation and live media-switching application for events and stage management. | HTML, CSS, JavaScript, Firebase, Electron |
-| **[ZelQuiz](https://github.com/punsarabimal/ZelQuiz)** | Real-time, session-based interactive classroom quiz web application built for educators and students. | Web Technologies, Firebase |
-| **[Doom Tools](https://github.com/punsarabimal/Doom-Tools)** | Custom suite of Python command-line utilities featuring file encryption and decryption tools for Termux. | Python, Bash, Linux CLI |
-| **[GitSync Mobile](https://github.com/punsarabimal/GitSync-Mobile)** | Lightweight Android Git client designed for quick repository syncing without storing permanent credentials. | Kotlin, Jetpack Compose, GitHub Actions |
-
----
-
 ### Languages and Tools
 
 <p align="left">
