@@ -2,10 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Punsara+Bimal+Madhusankha;B.Ed.+(Hons)+in+Information+Technology+Undergraduate;Web%2C+Android+%26+Python+Developer;Future+IT+Educator+%26+Automation+Enthusiast" alt="Typing SVG" />
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=punsarabimal&label=Profile%20Views&color=0d1117&style=for-the-badge" alt="Profile Views" />
-</p>
-
 ---
 
 ### About Me
@@ -39,4 +35,10 @@
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=punsarabimal&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=punsarabimal&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&hide_border=true" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
